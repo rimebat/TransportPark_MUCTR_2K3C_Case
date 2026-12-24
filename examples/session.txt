@@ -1,0 +1,14 @@
+# Run: ./build/fleet_app --empty --batch < examples/session.txt
+add-car EV "Учебный электромобиль" electric 17 900 1000 4 100 60
+add-driver D "Иван Петров" B
+add-route R "Центр" "Вокзал" 12
+vehicles
+drivers
+routes
+quote EV R 2 20
+plan T EV D R 2 20
+start T
+complete T
+trips
+report
+quit
