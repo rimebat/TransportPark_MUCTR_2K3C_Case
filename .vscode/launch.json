@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Вектор · открыть диспетчерскую (macOS)",
+      "request": "launch",
+      "type": "node",
+      "noDebug": true,
+      "preLaunchTask": "Вектор — собрать приложение для Mac",
+      "runtimeExecutable": "/usr/bin/open",
+      "runtimeArgs": ["${workspaceFolder}/Вектор.app"],
+      "console": "internalConsole",
+      "internalConsoleOptions": "neverOpen"
+    }
+  ]
+}
