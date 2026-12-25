@@ -1,0 +1,49 @@
+# Демонстрационная смена. Весь файл можно передать в fleet_app --empty --batch.
+add-car CAR-01 "Toyota Camry" combustion 8 6500 1200 4 100
+add-car CAR-02 "Kia K5" combustion 7.5 6500 1100 4 120
+add-car CAR-03 "Škoda Octavia" combustion 6.8 6500 1000 4 140
+add-car CAR-04 "Hyundai Sonata" combustion 8.2 6500 1250 4 100
+add-truck TRK-01 "MAN TGL" combustion 22 7000 2500 5000
+add-truck TRK-02 "Volvo FL" combustion 19 7000 2400 4000
+add-truck TRK-03 "КамАЗ Компас" combustion 20 7000 2100 3500
+add-bus BUS-01 "ЛиАЗ 5292" combustion 32 7000 2800 45
+add-bus BUS-02 "НефАЗ 5299" electric 95 900 3000 40 240
+add-car EV-01 "Porsche Taycan" electric 21 900 1800 4 100 75
+add-car EV-02 "Tesla Model 3" electric 17 900 1000 4 100 60
+add-car EV-03 "Zeekr 001" electric 19 900 1250 4 120 86
+add-driver D-01 "Алексей Орлов" B
+add-driver D-02 "Мария Соколова" B
+add-driver D-03 "Иван Морозов" C
+add-driver D-04 "Анна Белова" D
+add-driver D-05 "Максим Жуков" BCD
+add-driver D-06 "Елена Павлова" BC
+add-driver D-07 "Сергей Волков" BD
+add-driver D-08 "Леонид Котов" B
+add-driver D-09 "Арина Титова" C
+add-route R-01 "Сити" "Курский вокзал" 12
+add-route R-02 "Пресня" "Сокольники" 14.8
+add-route R-03 "Москва" "Нижний Новгород" 420
+add-route R-04 "Хамовники" "Таганка" 8.6
+add-route R-05 "Лефортово" "Павелецкая" 7.4
+add-route R-06 "Белорусский вокзал" "Арбат" 5.2
+plan T-101 CAR-01 D-01 R-06 3 35
+start T-101
+complete T-101
+plan T-102 BUS-02 D-04 R-02 25 0
+start T-102
+complete T-102
+plan T-103 TRK-02 D-03 R-05 0 2400
+start T-103
+complete T-103
+plan T-104 EV-03 D-08 R-01 1 10
+cancel T-104
+plan T-105 EV-01 D-07 R-04 2 15
+start T-105
+complete T-105
+plan T-106 CAR-02 D-06 R-01 2 12
+plan T-107 BUS-01 D-04 R-04 32 0
+start T-107
+plan T-108 TRK-01 D-03 R-02 0 3200
+start T-108
+plan T-109 EV-03 D-08 R-05 1 0
+start T-109
