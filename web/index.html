@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вектор · Транспортный парк</title>
+  <link rel="icon" href="/mark.svg">
+  <link rel="preload" href="/Bounded-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="/Manrope.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header id="bar"><div class="shell">
+    <a class="brand" href="#home"><img src="/mark.svg" width="40" height="40" alt="">Вектор</a>
+    <nav id="nav" aria-label="Разделы"></nav>
+    <div id="clock"></div>
+    <button class="square" id="help" aria-label="Справка и управление сменой" title="Справка и управление сменой"><svg class="icon"><use href="icons.svg#CircleHelp"/></svg></button>
+  </div></header>
+  <main class="shell" id="view"><div class="empty">Открываем смену…</div></main>
+  <dialog id="modal" aria-labelledby="modalHeading"></dialog>
+  <div id="notice" role="status" hidden></div>
+  <noscript>Включите JavaScript в браузере для работы с парком.</noscript>
+</body>
+</html>
