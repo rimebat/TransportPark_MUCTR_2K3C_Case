@@ -1,0 +1,13 @@
+/build*/
+/.cache/
+/.DS_Store
+*.user
+/.local/
+/tmp/
+__pycache__/
+*.pyc
+/Вектор.app/
+/output/
+/*.png
+/TransportPark-5.1.zip
+/TransportPark-5.1.bundle
